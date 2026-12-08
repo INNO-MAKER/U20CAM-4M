@@ -1,5 +1,7 @@
 # U20CAM-4M
 
+SKU: U20CAM-4M
+
 **Product Status: Active (No EOL plan)**
 
 USB 2.0 UVC camera module, up to 2688x1520 @60fps in MJPG, 71° diagonal field of view, manual focus. Plug and play on Windows, Linux, macOS and Android.
